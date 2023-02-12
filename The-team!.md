@@ -1,5 +1,5 @@
 <h1 align="center">The Team!</h1>
-El equipo está conformado por Julián David Ramirez (Ing. Sistemas), Alejandro McEwen (Ing. Sistemas) & Viviana Hoyos (Ing. Sistemas)  
+The team is made by Julián David Ramirez (Comp. Sci), Alejandro McEwen (Comp. Sci) & Viviana Hoyos (Comp. Sci)
 
 ***
 
