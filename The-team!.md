@@ -1,5 +1,5 @@
 <h1 align="center">The Team!</h1>
-The team is made by Julián David Ramirez (Comp. Sci), Alejandro McEwen (Comp. Sci) & Viviana Hoyos (Comp. Sci)
+The team is made up by Julián David Ramirez (Comp. Sci), Alejandro McEwen (Comp. Sci) & Viviana Hoyos (Comp. Sci)
 
 ***
 
