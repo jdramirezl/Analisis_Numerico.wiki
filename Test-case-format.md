@@ -1,6 +1,6 @@
 The test cases start with two numbers: n the number of nodes.
 
-The following n*(n-1)/2 lines describe the edges: u is the node index of the starting node, v is the node index of the end node, and w is the weight of the edge.
+The following n*(n-1) lines describe the edges: u is the node index of the starting node, v is the node index of the end node, and w is the weight of the directed edge.
 
 Example:
 <p>3</p>
